@@ -1,6 +1,13 @@
 
 # ARIES Atmospheric AI Dashboard
 
+## Live Dashboard
+
+Explore the live application:
+
+[Open ARIES Atmospheric AI Dashboard](https://aries-atmospheric-ai.streamlit.app/)
+
+
 ## Project Overview
 
 This project is an AI-based atmospheric data analysis and machine learning dashboard developed as an independent research project.
